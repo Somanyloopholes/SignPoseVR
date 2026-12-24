@@ -39,3 +39,7 @@ The app requires a **Meta Quest headset** (Quest 2, Pro, 3, or 3S) and is availa
 4. The app automatically advances to the next random sign.
 5. Press **Skip** to move to the next sign without matching.
 6. Press **Change Mode** to switch to **Quiz Mode**. The reference image is hidden, and you sign from memory. Your score is displayed and increments with each correct match.
+
+## Contributors
+- [@Somanyloopholes](https://github.com/Somanyloopholes)
+- [@YashAnandChouhan](https://github.com/YashAnandChouhan)
